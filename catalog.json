@@ -1,0 +1,546 @@
+{
+  "snapshot": "2026-12-29",
+  "sources": {
+    "gamedev": {
+      "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+      "rev": "07bce98d05ba2a91b191a1e5fc543d9ea53dc6d1",
+      "starsApprox": 18936,
+      "license": "Apache-2.0",
+      "licensePath": "licenses/awesome-gamedev-agent-skills/LICENSE"
+    },
+    "obsidian": {
+      "repo": "obsidianmd/obsidian-skills",
+      "rev": "43d0e1faa2c671b07264cfd5e2406d6f5745eba5",
+      "starsApprox": 60157,
+      "license": "MIT",
+      "licensePath": "licenses/obsidian-skills/LICENSE"
+    },
+    "frontend": {
+      "repo": "anthropics/skills",
+      "rev": "719bc4d770751e89b8937629f83a2f87bcdef070",
+      "starsApprox": 213184,
+      "license": "Apache-2.0",
+      "licensePath": "licenses/skills/LICENSE.txt"
+    },
+    "design": {
+      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "rev": "336a501bafa5d34c3d91f39b45d35636d410252b",
+      "starsApprox": 174795,
+      "license": "MIT",
+      "licensePath": "licenses/ui-ux-pro-max-skill/LICENSE"
+    },
+    "diagrams": {
+      "repo": "softaworks/agent-toolkit",
+      "rev": "3027f20f3181758385a1bb8c022d4041dfb4de84",
+      "starsApprox": 2816,
+      "license": "MIT",
+      "licensePath": "licenses/agent-toolkit/LICENSE"
+    },
+    "blender": {
+      "repo": "EL4CTEO/blender-skills",
+      "rev": "d26a1324ab74b5e1b952b1f7d5e776231d3aae8e",
+      "starsApprox": 8000,
+      "license": "MIT",
+      "licensePath": "licenses/blender-skills/LICENSE"
+    },
+    "drawio": {
+      "repo": "github/awesome-copilot",
+      "rev": "72b50b3a8e3730d0d4f715cb8202740894414f74",
+      "starsApprox": 42500,
+      "license": "MIT",
+      "licensePath": "licenses/awesome-copilot/LICENSE"
+    }
+  },
+  "skills": [
+    {
+      "name": "phaser-core",
+      "group": "games",
+      "task": "Start a 2D game in Phaser",
+      "ua": "Запустити 2D-гру в Phaser",
+      "prompt": "Build a scene with a player and a finish line. Restart it twice and check for duplicate input events.",
+      "exampleUA": "Зроби сцену з гравцем і фінішем. Двічі перезапусти її й перевір, чи не дублюються натискання.",
+      "source": "gamedev",
+      "path": "skills/web-engines/phaser-core",
+      "requires": [],
+      "files": {
+        "LICENSE": "6f82dcfeb95a1c0a0452180a3b16f21bf82111780018fed59d95a052b5b75f6c",
+        "NOTICE": "2dcb65b1c5be24e5ba11e937f3996100f4e980d8cf8ac5b30ba1d70dae6c40f8",
+        "references/scene-flow.md": "afd2b2a49e8a181e763ee5366d16a21cdc0ada3cd273b04372e8a31ba6dc2cfd",
+        "SKILL.md": "321e5792f0c5cb7f77d3459212813a85dd2aae6b7248c1643467014c076d5e81"
+      }
+    },
+    {
+      "name": "threejs-scene-setup",
+      "group": "games",
+      "task": "Set up a 3D scene in Three.js",
+      "ua": "Підготувати 3D-сцену в Three.js",
+      "prompt": "Set up a track, a perspective camera and a resize handler. Keep the track visible on portrait screens.",
+      "exampleUA": "Додай трасу, перспективну камеру й адаптацію до розміру вікна. У портретній орієнтації траса має лишатися в кадрі.",
+      "source": "gamedev",
+      "path": "skills/web-engines/threejs-scene-setup",
+      "requires": [],
+      "files": {
+        "LICENSE": "6f82dcfeb95a1c0a0452180a3b16f21bf82111780018fed59d95a052b5b75f6c",
+        "NOTICE": "2dcb65b1c5be24e5ba11e937f3996100f4e980d8cf8ac5b30ba1d70dae6c40f8",
+        "references/scene-graph.md": "5fe5c2d797d3cb221c46adc811c13e47a5fd814544d25eac89dc1e0b9f59e85f",
+        "SKILL.md": "8819922796c4674af917be1759c9499d5856b0b970909c77d6cb2f5ab36728f7"
+      }
+    },
+    {
+      "name": "unreal-blueprints",
+      "group": "games",
+      "task": "Debug a UE5 Blueprint",
+      "ua": "Розібрати помилку в Blueprint UE5",
+      "prompt": "The checkpoint fires twice. Trace the overlap events and show which Blueprint nodes to change.",
+      "exampleUA": "Чекпойнт спрацьовує двічі. Простеж події overlap та покажи, які вузли Blueprint змінити.",
+      "source": "gamedev",
+      "path": "skills/unreal/unreal-blueprints",
+      "requires": [],
+      "files": {
+        "LICENSE": "6f82dcfeb95a1c0a0452180a3b16f21bf82111780018fed59d95a052b5b75f6c",
+        "NOTICE": "2dcb65b1c5be24e5ba11e937f3996100f4e980d8cf8ac5b30ba1d70dae6c40f8",
+        "references/communication.md": "bc6f6eb3f82a173430645d8522e536f68765e937216f5c93a9bf646ad257c808",
+        "SKILL.md": "65b2b76d6a865b530f1806ad589531e6ab6dbf9d233005fc1b9560d2a7aeba8e"
+      }
+    },
+    {
+      "name": "unity-physics",
+      "group": "games",
+      "task": "Fix Unity collisions",
+      "ua": "Виправити зіткнення в Unity",
+      "prompt": "A fast ball passes through a wall. Compare the collider setup and collision detection modes before changing the timestep.",
+      "exampleUA": "Швидкий м’яч проходить крізь стіну. Звір колайдери й режими виявлення зіткнень, перш ніж змінювати крок фізики.",
+      "source": "gamedev",
+      "path": "skills/unity/unity-physics",
+      "requires": [],
+      "files": {
+        "LICENSE": "6f82dcfeb95a1c0a0452180a3b16f21bf82111780018fed59d95a052b5b75f6c",
+        "NOTICE": "2dcb65b1c5be24e5ba11e937f3996100f4e980d8cf8ac5b30ba1d70dae6c40f8",
+        "references/physics-2d.md": "7e938bdfb1404fccb9fc320644c64c257bf7bc90e11e8f8adfab3b10bacf9328",
+        "references/raycasting-and-joints.md": "2cc5b17ec7abef4646576e1accb5f1fc5edd25d3a82601ded8fc8412f67032ec",
+        "SKILL.md": "94b8734372703de2ec3ac6bddcabb90f8897a18beda4e6e2e0ab08bedc1fdfe3"
+      }
+    },
+    {
+      "name": "camera-systems",
+      "group": "games",
+      "task": "Smooth a chase camera",
+      "ua": "Прибрати ривки ігрової камери",
+      "prompt": "Tune the chase camera so it looks ahead in turns. Check the same corner at 30 and 60 fps.",
+      "exampleUA": "Налаштуй камеру, щоб на повороті було видно дорогу попереду. Порівняй той самий поворот на 30 і 60 кадрах/с.",
+      "source": "gamedev",
+      "path": "skills/disciplines/camera-systems",
+      "requires": [],
+      "files": {
+        "LICENSE": "6f82dcfeb95a1c0a0452180a3b16f21bf82111780018fed59d95a052b5b75f6c",
+        "NOTICE": "2dcb65b1c5be24e5ba11e937f3996100f4e980d8cf8ac5b30ba1d70dae6c40f8",
+        "references/follow-and-framing.md": "23b74002c99931d7ec1dae787d030311f0817b31cb55bff5eac39be4faf94a20",
+        "SKILL.md": "450c13930bcd3a5fdef74edee57f5c514168ccd30da61462bae088abc09d4920"
+      }
+    },
+    {
+      "name": "web-game-playtest",
+      "group": "games",
+      "task": "Test a browser game",
+      "ua": "Протестувати браузерну гру",
+      "prompt": "Start a round, collect one coin and restart. Record the score and a screenshot after each action.",
+      "exampleUA": "Почни раунд, підбери монету й перезапусти гру. Після кожної дії збережи рахунок і скриншот.",
+      "source": "gamedev",
+      "path": "skills/web-engines/web-game-playtest",
+      "requires": [],
+      "files": {
+        "agents/openai.yaml": "9ecf9f5283933f1dd936d31e903862ce2b21a1dbf0f5e98bf9d894339e7eb6bb",
+        "LICENSE": "6f82dcfeb95a1c0a0452180a3b16f21bf82111780018fed59d95a052b5b75f6c",
+        "NOTICE": "2dcb65b1c5be24e5ba11e937f3996100f4e980d8cf8ac5b30ba1d70dae6c40f8",
+        "references/browser-plans.md": "06afa51ff23714416be796c476dd917b3b92dbdea0e0c415fd920385ee70d140",
+        "scripts/playtest.mjs": "feae01bc8d3fcd748f202d4ecade561c5b6149c2a737df994e0a2870bab41c7f",
+        "SKILL.md": "342722fa287f2c35718cea076d2045a373ca95e183483ebd9e992532cb4a4c4b"
+      }
+    },
+    {
+      "name": "mermaid-diagrams",
+      "group": "diagrams",
+      "task": "Draw a flow or Gantt chart",
+      "ua": "Намалювати схему або діаграму Ґанта",
+      "prompt": "Turn the milestones in this brief into a Mermaid Gantt chart. Flag missing dates.",
+      "exampleUA": "Зроби з етапів брифу діаграму Ґанта в Mermaid. Познач відсутні дати.",
+      "source": "diagrams",
+      "path": "skills/mermaid-diagrams",
+      "requires": [],
+      "files": {
+        "LICENSE": "4b4447da5344f8b2d3a8a19ba8366d1ac7a24d9ab4690bd04576dc772ddf8321",
+        "README.md": "e2f7f6e8d4415c57368cf0492eb98b12be18526f963383a9e64dcb741eb602de",
+        "references/advanced-features.md": "5b816a153915de49ccae229a70103e724f68c3fc8b7a5b38f67a59f973af37bc",
+        "references/architecture-diagrams.md": "117bc72208e20dacb355d007b444dce7433f174a0ba9b76ab0a3361b8d580706",
+        "references/c4-diagrams.md": "28e73813c730721995aab4084b913459687a8065f28e2a5e8ef7a94cd8116fd9",
+        "references/class-diagrams.md": "5eba3606f37be8409843826901f0c846a1bd4796e2e9145c787d4e5ba1646ce3",
+        "references/erd-diagrams.md": "639ee58f4925e0721fc3a2c70fd083ec256fe861baa62a56d039c01315fc58ff",
+        "references/flowcharts.md": "73b599797659ced9211ab947e3d4aee4f3ef2bfb4c1aefcfd6537276d2a21f96",
+        "references/sequence-diagrams.md": "11900f082d21c7e3fc0addcd2bf50689a1c36a5af806207942a2f772cb5e2b3b",
+        "SKILL.md": "79bca3c767a821a28aa7d83a9673010b2066afa4889923ea5946153c8967e824"
+      }
+    },
+    {
+      "name": "draw-io-diagram-generator",
+      "group": "diagrams",
+      "task": "Create an editable draw.io file",
+      "ua": "Створити редаговану схему draw.io",
+      "prompt": "Map the path from script to final render in a .drawio file. Show where a revision sends the edit back.",
+      "exampleUA": "Перенеси шлях від сценарію до рендера у файл .drawio. Покажи, куди повертається монтаж після правок.",
+      "source": "drawio",
+      "path": "skills/draw-io-diagram-generator",
+      "requires": [],
+      "files": {
+        "assets/templates/architecture.drawio": "b75427c47b381887650d60c9be74269b305e68bc418c349535e0b9c8311583ed",
+        "assets/templates/er-diagram.drawio": "87916374e712c64bce81187ec58ef990a8f55e7f656614debf3e375089159575",
+        "assets/templates/flowchart.drawio": "a00283e5805cb869de9f1966e4eb9a573ab93acde90599e2387f4afd55ba324e",
+        "assets/templates/sequence.drawio": "612fea7621632ba547f5895db68d1f4e4c0e1a151075c182fa17fb74a687df11",
+        "assets/templates/uml-class.drawio": "699a57fc74bf31a7e8ee9e9a235287704a1ecb336aa4cc0b1bf90a80cbc766de",
+        "LICENSE": "e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823",
+        "references/drawio-xml-schema.md": "58972b7b420bc0825e5c27df1d9820629e9572f242cc6c5b3aaf0ddf3285ada6",
+        "references/shape-libraries.md": "8c7af0e6b0f51a90f6cc596febbf5f5a37451aeba039c8801bb2f460ab8b615f",
+        "references/style-reference.md": "284445db390c99e4b753884a168c2d61f7a960e2c96177205fe0fb98155ee5be",
+        "scripts/.gitignore": "e46e17a5808f62786c2c800d6e7e9186873dce392c04f5e0929d69f7339b8733",
+        "scripts/add-shape.py": "7b841276a0801fa3016e2058c1fb03cd57126f7675fc617f6b931de34b9bd8b0",
+        "scripts/README.md": "790781b7c18fffdce93a43469485b6e94eabc3443ff97866d3c7b87c8c34fd47",
+        "scripts/validate-drawio.py": "797cffe7564935a15889b278f8cab7e1a242a8af68cb029c65599260962804e9",
+        "SKILL.md": "0d5d86c1fe7dc596f9bb7058291469cf5671ab55fcfeabce8451eb513a705868"
+      }
+    },
+    {
+      "name": "excalidraw-diagram-generator",
+      "group": "diagrams",
+      "task": "Sketch a branching idea",
+      "ua": "Намалювати розгалуження в Excalidraw",
+      "prompt": "Make an editable .excalidraw map of a quest with two decisions and three endings.",
+      "exampleUA": "Зроби редаговану карту квесту у .excalidraw з двома рішеннями і трьома фіналами.",
+      "source": "drawio",
+      "path": "skills/excalidraw-diagram-generator",
+      "requires": [],
+      "files": {
+        "LICENSE": "e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823",
+        "references/element-types.md": "57238dcce1ae42028705d6480819f1e2f40366a0aeccb567986088d51b16da04",
+        "references/excalidraw-schema.md": "fd153de21f64eb2d0018461f8d674801b7ec54eb2bf8686bb1df4358e40b014a",
+        "scripts/.gitignore": "49f9ee4c099793eb02a72838891842a5ce6e26ecde0a79bd658dab5af79fa8ca",
+        "scripts/add-arrow.py": "7eb13b7a924e9c63f7b6193683ee7951ac3914e30895a41ed443db3b01df2b9a",
+        "scripts/add-icon-to-diagram.py": "63de7c9cdf9290c11820bd18e2b1b58a7ef93ba1dc3957dd188449c48205281d",
+        "scripts/README.md": "b541d038477d184630aa5e7a2e8335b2fbd54dba7b3282b48765a744feb60a3f",
+        "scripts/split-excalidraw-library.py": "af99780564a93590730b0d816da384e46765ee7970200ec440343a8fc1dfbd21",
+        "SKILL.md": "3716375aca4ef46ac4b9e0c6cc349e472be9e1a75df47873d587b7eae56cebce",
+        "templates/business-flow-swimlane-template.excalidraw": "30f4708c5e93a6602e8687b73c6f440fd6e8996189d87dc7530224786a3bfacb",
+        "templates/class-diagram-template.excalidraw": "4d3f8984ddb57c27d5ffb7d68331a1ea59a4928c986a1b0e366586e9ed6198e4",
+        "templates/data-flow-diagram-template.excalidraw": "da41355072ce76a594bd405696de7f6ba65da6b90cef4a6480addb3947e50533",
+        "templates/er-diagram-template.excalidraw": "50313fac3520d3fe60387dc9386c5589e5fc46795d242efc3663cac336aab096",
+        "templates/flowchart-template.excalidraw": "2d40fe507d44c45ba46a4d5be24ed5ceff380fb1651c86296ab2d1ff6c8c2eea",
+        "templates/mindmap-template.excalidraw": "d619a1d95d1e6800f3464c39dc30b78585b690bbc5e844d33051a18d94484d45",
+        "templates/relationship-template.excalidraw": "fb6414487e26d5c6af5f2e64c5d8084f08968a730ad0be828f189d1db41ca6ca",
+        "templates/sequence-diagram-template.excalidraw": "1edf67683f35f4b7f2ac4c3e23d674ddb966fe1b9e53801dbf98f8a6b66394d9"
+      }
+    },
+    {
+      "name": "json-canvas",
+      "group": "diagrams",
+      "task": "Build an Obsidian Canvas",
+      "ua": "Зібрати дошку в Obsidian Canvas",
+      "prompt": "Create a .canvas storyboard linking these six scene notes in playback order.",
+      "exampleUA": "Збери розкадрування у .canvas. Зв’яжи шість нотаток про сцени в порядку відтворення.",
+      "source": "obsidian",
+      "path": "plugins/obsidian/skills/json-canvas",
+      "requires": [],
+      "files": {
+        "LICENSE": "64c64d48361edfe8610016441bf593256ea9b67f133b00f47c55aa29ee878567",
+        "references/EXAMPLES.md": "f5ce15a4b74643122396265e8c37c828874a4005794de2aee7030662968768eb",
+        "SKILL.md": "4db4e69eea910b598c249e41bcdda85a70856348adaf11c35371198e258d50a6"
+      }
+    },
+    {
+      "name": "frontend-design",
+      "group": "design",
+      "task": "Design a landing page",
+      "ua": "Зробити дизайн лендингу",
+      "prompt": "Build a portfolio page around one full-width still. Keep the project title readable on mobile.",
+      "exampleUA": "Зроби сторінку портфоліо навколо одного кадру на всю ширину. Перевір читабельність назви на телефоні.",
+      "source": "frontend",
+      "path": "skills/frontend-design",
+      "requires": [],
+      "files": {
+        "LICENSE.txt": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
+        "SKILL.md": "d91970639e9f5c37682ac7ab60094d35f1c7c1f38d731bd56396563aee10c1d3"
+      }
+    },
+    {
+      "name": "ui-ux-pro-max",
+      "group": "design",
+      "task": "Choose type, colors and UI patterns",
+      "ua": "Підібрати шрифти, кольори й елементи інтерфейсу",
+      "prompt": "Compare two palettes and type pairings for a video editor. Show selected and disabled states.",
+      "exampleUA": "Порівняй дві палітри та пари шрифтів для відеоредактора. Покажи вибраний і неактивний стани.",
+      "source": "design",
+      "path": ".claude/skills/ui-ux-pro-max",
+      "requires": [],
+      "files": {
+        "data/app-interface.csv": "331e7cf2c0b222d80c566c5f255c63cb339f65bfd02e471a720f28e4864a9f08",
+        "data/catalog-summary.json": "addd9c9b7f24ef67950f2f4a419b054c9a4409eec0634a04db8a2d68f9ba7fdf",
+        "data/charts.csv": "80045f5793cbeca3b1373831851c992444a38967960cbba900c1472f1420e978",
+        "data/colors.csv": "f14cc97bc4c3527e6181b2ec3231704271249ca4ad56dcaa9bf562ab795a3dd7",
+        "data/data-provenance.json": "2e3cfbd927d6101abae5ca5e2449bc082d3bb665b9d9c1445f0e04c4ce2ec52c",
+        "data/google-font-licenses.json": "35688523f2955795caa1a47c53b83099e60c1708461476f9cc3a050cf3b0148a",
+        "data/google-fonts.csv": "1c8c3b2ea1faf6a1012da463756def8b3889db33f2226f0343bb4daa80307d03",
+        "data/icons.csv": "50816c6012030178195a16ee481ebf58b47bd985d70e8ec58886cc83f6eddafc",
+        "data/landing.csv": "9a2edd3bb676c2a58f00ade7a062e285222d4297bfd847c8d5b056f0dbbf52d0",
+        "data/motion.csv": "f3fde3b915b2d9eeb7aed034ca728fc0a9cf497421b28ded07154dea69e66933",
+        "data/phosphor-icons-upstream.json": "2399325233b277b5c97a80e6a5e8941154f5d057beee4e7613db87c87d700236",
+        "data/products.csv": "88aa8720e061d22494695aa7dbdc0c5bafcef999c86eba7084daeaaaae78c5f0",
+        "data/react-performance.csv": "3d925802539abac5afeb63ae8aa1960b7229ad271b3a47caed40ab2d97ad0734",
+        "data/stacks/angular.csv": "704be83f2bad30c7e6de01afb113ffa01e0c458762f48b7102f31ba2367b5553",
+        "data/stacks/astro.csv": "2c2f55fadaafc05e04cc321c8194a1a28b656e6757fe2ba316f41b16428299c6",
+        "data/stacks/avalonia.csv": "442fca14675a020683473e7e49f08abb27b9df0765c80efe54aef61f1a4ac258",
+        "data/stacks/flutter.csv": "64dba0ac17349f28bce517a0f5f48c54d9ed2e487ec0c0258303463b382f41a0",
+        "data/stacks/html-tailwind.csv": "d05a581d20af57b8ca0104a6d31d90a07c437d500662a96c3029fc2f9a4678ee",
+        "data/stacks/javafx.csv": "2e819b8d5abdd23ad4dae0991650fdb57af497aabd68b37463aa9c442944c869",
+        "data/stacks/jetpack-compose.csv": "557d6c6e7be9f68184c546655c65c46831d7558325b7f5652f13b3d1985e7b3f",
+        "data/stacks/laravel.csv": "854ea4daa5fc61292d22235ad33b49ba3fe22423c3de8d3cb03758ffed3b59f9",
+        "data/stacks/nextjs.csv": "ecd2c27b2ea0127d203ae726060efcdd7335b5e83f96b99e4f3befbbfeebd5a4",
+        "data/stacks/nuxt-ui.csv": "8d6cea7382b94f762f97f41318875bcface18e35599c1fab620d5675ab5e9aad",
+        "data/stacks/nuxtjs.csv": "3d9b54ed2d151bd9c86e9e5609b8a6f88a00c4c52fa601a30af96c49b2c4d176",
+        "data/stacks/pyside6-qss.csv": "95c9f067dc6b250ea0b0eb6175ec41fc1e366524d6971202a4b71267518ea238",
+        "data/stacks/react-native.csv": "ba31dd9c0c04da6bc02a74448bf121f9c0728ae5ba3b4d47b487778b0a1135b5",
+        "data/stacks/react.csv": "baa9abc1a8449bcc6ea4a91226548911d7ecbc89d5aa4ec75527aaabb0d91255",
+        "data/stacks/shadcn.csv": "e56cfde5b74907836ac3582a4779d5b7f3d206a702ab81b8669a1b668c3eeb51",
+        "data/stacks/svelte.csv": "f6e379ba802941ba26b01d4ffbe3cd39120f2587659a1d93851c707f66bc13db",
+        "data/stacks/swiftui.csv": "55915ff33036871a64bbf2d2375a01ae26cfdcdb2e7634bdcd56966aaaf055a6",
+        "data/stacks/threejs.csv": "78972ceb7814f88b14bf4a26594b72ee5b6aced0551a0ab5cc537b3d758e24a4",
+        "data/stacks/uno.csv": "a0474363e4225b5367214d5675fd3e075f137026f9500f0d04357882ef4f6d48",
+        "data/stacks/uwp.csv": "c409f08c1fbba1f1029f1acaa554e7b4471cc85517a5751c9f2e62465badcd5c",
+        "data/stacks/vue.csv": "b655f1ebb9dff2652d15981f31b1784c8a6d4759efd2815a14f3088257569f95",
+        "data/stacks/winui.csv": "e676dc1c13ee6c205c40b0746f1335150a346c7a49a0616d2545bc3d2c930c85",
+        "data/stacks/wpf.csv": "9781a9950b20333637b30a02e498b7efca21b618a3eeb8665836f3ac6e974da7",
+        "data/styles.csv": "a9b6cadbd1cb9e7cb8398a3b445e0691d01e42ed5e5efa60a5d0c08c99c8100d",
+        "data/typography.csv": "321fc446e89024488ebae96dda93efc4d2307bd8bddb240857ad51364f6782c8",
+        "data/ui-reasoning.csv": "60b8b1a0fc426d65c8d536fbd348e89e6c6484ab9cb54ddbcfe85b4339d960f9",
+        "data/ux-guidelines.csv": "03b89ae5e237ab2f23a2e9a7ecebd5d70e42776341d0d7eb7302393fbd79c26a",
+        "LICENSE": "738f69dfa83db5c347c678fb9d90e560877059f0de93a327c39001bff92dc014",
+        "references/pro-rules.md": "a70245dd2ddd295d363cb162269aa692fae82ace82f435caf91ef79f5433565f",
+        "references/quick-reference.md": "96abf9945ed3f0b14a304d45a4d0a1453cce37f8130977caad0940415167eb3c",
+        "scripts/core.py": "a0471e2331e5b4f2de392c8ae1c7ebc2d26eb43325479edeb5657f4b1d7a70e4",
+        "scripts/design_system.py": "f5a887dc7bb349f357acf011243799363852fcd188814cecefde711acc750335",
+        "scripts/preview.py": "f6ecb2a5c653162942accced536e5df25d6de3d2b72d7901943981199195d83b",
+        "scripts/reasoning_contract.py": "b8bac1af82aa280d3e06f00aabaeac4337e632996b07fed874e2b6ee6e9c5913",
+        "scripts/search.py": "02cd90196fc98691278e01ed34095edb698d774666927cf316a468e48bd3f448",
+        "scripts/tests/fixtures/catalogs/google-api.json": "22d8dc81a7d6827b7e8b64b53e7d184210fb9759e8e294e0d5133c81cc460176",
+        "scripts/tests/fixtures/catalogs/google-catalog.json": "c608ad5c4084ebc50a4bbbfb69ea2456c01fd5519c457e18410fffd250ae948f",
+        "scripts/tests/fixtures/catalogs/google-existing.csv": "4e0761b839dc6b2187a370e82eddc0aed8a7ff10c09e28dd814bb3656dac595b",
+        "scripts/tests/fixtures/catalogs/google-metadata.json": "30bffc29ae348416a2de2f9c6c418e768e4578f136b0f4bac5d2f70124f2e9ba",
+        "scripts/tests/fixtures/catalogs/google-overrides.json": "6243a48a4619986768c4628e2d0c98ff195beba71ba9be5df8f0c52fc6d90c0b",
+        "scripts/tests/fixtures/catalogs/icons-curated.csv": "68362c9a700c13b96f000784a0198c1c7e117a7088a01c85744e44233038fe9d",
+        "scripts/tests/fixtures/catalogs/phosphor-core.json": "ae4d0bb076240824e1b643c2270d1f8cc0952a69502ec1e622b7dedd85b930bb",
+        "scripts/tests/fixtures/catalogs/phosphor-package.json": "500588c757d6de03e3d7e69b27a8b8b1f88ccf6bb0333e4c1e9b0d6a4f112475",
+        "scripts/tests/fixtures/catalogs/phosphor-react-exports.json": "d79f2ee0afdbc2f87776733e145df3538a16a25d7c2fba0056bb48295dad0ded",
+        "scripts/tests/fixtures/catalogs/phosphor-react-package.json": "1c57a1d76bcc0cdd3632d4c18b9c0e79576b4591df39831c9607e5d0eb4f2cec",
+        "scripts/tests/fixtures/relevance-baseline.json": "0df200fc54c1cb97a52d6775e7f501509163cea8f8b73fd7268429bc1f835afe",
+        "scripts/tests/fixtures/relevance-cases.json": "eb2b79b3a3135089ce86af5d818c275e0098f2f6c717f006b9b1d3829cb40079",
+        "scripts/tests/fixtures/relevance-thresholds.json": "5a5289df85dde3f8736a1a4ae1849e75c297d1f2e054a6dcedb946c96effb63d",
+        "scripts/tests/test_ambient_motion.py": "493f4070706c00549ccae15e19a880e228ec355df89e273a13bc3f55245aeb82",
+        "scripts/tests/test_ansi_display_width.py": "e65446ff0785d04df732d2baa57efcceabeec57123e1b7d9070e69613f7f7f4e",
+        "scripts/tests/test_catalog_refresh.py": "3e2ca5d12702318f641ae62d0c14f22a3bcc84d84e79b863c0e947d475604adb",
+        "scripts/tests/test_catalog_summary_line_endings.py": "fa6ff09f0ec2c99013588c77397f5082dddebe8f467e94c5f8378ec9595f4989",
+        "scripts/tests/test_chinese_script_locale.py": "4f803c6115f3b91c770cfa20026ac1275664690a8f123d035c1fc2b774986b9b",
+        "scripts/tests/test_cjk_search_aliases.py": "13b53e2eefddfe63ff4d4c52a2d4c6843bd86a2b2ef1adc71dfecc2568f64359",
+        "scripts/tests/test_core_data_quality.py": "a3ce6b78262445ae19e7bd60a32439a8842b7d0d62ed2582905c9ec9bf233a20",
+        "scripts/tests/test_core.py": "3bf0c443d8f8fdde3e60d4808a124888b90b14c17c3e27721baa46e0b3a1d0a6",
+        "scripts/tests/test_data_contracts.py": "6c819a2596520e47f4f459ed6b763fec5fb71e35a8074563f8c35432fc5c9ced",
+        "scripts/tests/test_design_system_density.py": "8e3c5d0961af6efcca7c74f9398afd218874f3ac4bdd553d432d295688407a47",
+        "scripts/tests/test_design_system_mode.py": "63b28529bce7a07721ff58c02d26bdc90fd8154c87e8dc4b069bda6e18029921",
+        "scripts/tests/test_design_system_preview.py": "46b934abfc3eef00a0981276005033efa11b40cad9a7d0c897ca6f1ca7b242e5",
+        "scripts/tests/test_design_system_stack.py": "83d09ffe8cfbf7b265f362129f061dfe8e5e167ce5db43adaead197cabc9ca38",
+        "scripts/tests/test_design_system_tokens.py": "a23e0207074079390caf5c4720b8f4c96d8d8c4dac18a448826553fb6561b4f7",
+        "scripts/tests/test_detect_page_type.py": "535c987e6b0b8b4a064a39fa46e9db1d14f152833991759c9873ba40699f5ef0",
+        "scripts/tests/test_form_error_handling.py": "39ebda1e6d4f01e6d5a80f9143600af2cf78112cbb87c61e62aeb9cd28a29526",
+        "scripts/tests/test_ime_composition.py": "7d4fc32b18ccfca02835a48163c93a36f44f9a794d25aaca888bba0b2127c05e",
+        "scripts/tests/test_map_guidance.py": "1564c10c01676423c32de146559f7b4023423f9f374ad6f88d205debf6196e4f",
+        "scripts/tests/test_map_product_types.py": "36f70fa5cd0ed71084be2cbf2eac20f59f3304c60ba1ce8b7e8c7690a11f4d77",
+        "scripts/tests/test_missing_data_files.py": "4e8652fe8487fa1823c10e4fb893f5e88656c7b8d9b96fcbea2cf3bc3c2a0aa3",
+        "scripts/tests/test_native_desktop_stack_freshness.py": "f74710c2777784e21004ae48ac34eb8f708664a2284e372fb7cddbf5619cebf9",
+        "scripts/tests/test_persist_slug.py": "08fb8e2540f91330ccbc9d98b4ae6bf28ec5d597759e1665bdb3b7b858c886d9",
+        "scripts/tests/test_portuguese_search_aliases.py": "48d52c83dff4a81433fec896ea61d9785264af4bb3e57e06eeef2357394c00d5",
+        "scripts/tests/test_query_contract_order.py": "6ea05e63caee27d588e4cf7cd9e90a66ad4141eeb11036506563415c66a55600",
+        "scripts/tests/test_relevance_evaluator.py": "2fe56a4d6fe5fff15ff592274b0eeaba925146cefea6c0fa29d8f1b77c9aca1f",
+        "scripts/tests/test_rtl_support.py": "ef644346774adffeb379c49794bbf1dabb473743e40c8d688418f257787963c9",
+        "scripts/tests/test_search_cli_options.py": "25ddb9c62c5ccb7509d0ae6b9ea54cb699b6d2ca9033ed5b834db7fd15064ccf",
+        "scripts/tests/test_skill_script_paths.py": "7cec24b94be771bc60bc84f8993e614bb16d4047930e1dd3d3bed91628311d44",
+        "scripts/tests/test_style_taxonomy.py": "58c14be6c741de5382e3aeca858480570ba96d374532c3b22f44851a02d3076b",
+        "scripts/tests/test_text_layout_resilience.py": "b51d32ee8a15505b87cb81957fb2d1b385e041e8beb4463c311d236bfd29ebd4",
+        "scripts/tests/test_web_stack_freshness.py": "6335ab2e3133cba79480abd32ddd89cbed8fd14460bd1b9234cc9d0d7a59f6c5",
+        "scripts/validate_data.py": "324c43b4ab98bd60555b36fff7d91b8050821c9098389384b8dca6a6479df530",
+        "SKILL.md": "da9076af213b8cf93043cd80501dc45845713e9ba83dec2c1b4bdf797188e6df"
+      }
+    },
+    {
+      "name": "game-ui-ux",
+      "group": "design",
+      "task": "Lay out menus and HUDs",
+      "ua": "Спроєктувати меню й HUD гри",
+      "prompt": "Lay out a lap counter and a speedometer for a phone. Keep both clear of the touch controls.",
+      "exampleUA": "Розмісти лічильник кіл і спідометр на телефоні, щоб пальці не перекривали показники.",
+      "source": "gamedev",
+      "path": "skills/disciplines/game-ui-ux",
+      "requires": [],
+      "files": {
+        "LICENSE": "6f82dcfeb95a1c0a0452180a3b16f21bf82111780018fed59d95a052b5b75f6c",
+        "NOTICE": "2dcb65b1c5be24e5ba11e937f3996100f4e980d8cf8ac5b30ba1d70dae6c40f8",
+        "references/layout-and-flow.md": "b7892e5526c44730977efda80beedad441bea296d4365e928d73ed7390f22bc7",
+        "SKILL.md": "094467853b1f376d26530e548da134835eee2cfc26d283938dc6540c2cf62260"
+      }
+    },
+    {
+      "name": "webapp-testing",
+      "group": "design",
+      "task": "Test a web interface in Playwright",
+      "ua": "Перевірити сайт у Playwright",
+      "prompt": "Test the menu at 390 and 1440 pixels. Save screenshots and list any controls that stop responding.",
+      "exampleUA": "Перевір меню на ширині 390 і 1440 пікселів. Збережи скриншоти й перелік кнопок, які перестали реагувати.",
+      "source": "frontend",
+      "path": "skills/webapp-testing",
+      "requires": [],
+      "files": {
+        "examples/console_logging.py": "ea46877289acb82da7e7ce59d0bc37c8977cd57e2a006d0c88d7a1c625bf95da",
+        "examples/element_discovery.py": "d63c89604a22f8845d724e95dda45db49b1bf57c25ce0a83afbb7b8da3d402f0",
+        "examples/static_html_automation.py": "9d533aafb875ee3ab8b8ebf8f5b9003ac8d999da3d09b285cce252e623140064",
+        "LICENSE.txt": "bc6b3af2f331cbc7fb0da1344efb2cbe5877a31498b4d70dbc7000f3405a1362",
+        "scripts/with_server.py": "b0dcf4918935b795f4eda9821579b9902119235ff4447f687a30286e7d0925fd",
+        "SKILL.md": "51b7349e77ec63b7744a6f63647e7566a0b4d2e301121cc10e8c2113af6556a2"
+      }
+    },
+    {
+      "name": "blender-core",
+      "group": "blender",
+      "task": "Inspect a Blender scene",
+      "ua": "Перевірити сцену Blender",
+      "prompt": "Inspect the saved scene and report the active camera, resolution and frame range. Leave the file unchanged.",
+      "exampleUA": "Перевір збережену сцену. Вкажи активну камеру, роздільність і діапазон кадрів. Не змінюй файл.",
+      "source": "blender",
+      "path": "skills/blender-core",
+      "requires": [],
+      "files": {
+        "agents/openai.yaml": "3025678f5cd3e031e3c4b80ef4ca4e2416e849e3977fbf3a4a01e810ffce1dbe",
+        "LICENSE": "d81d0037e3a29a01ccfefaae420d5ba73e905cabf3995700e9075c7205c06cc5",
+        "references/api-changes-5x.md": "8903912b6bda5e40e5c84debb422d907719b138f584910ae30c1fa1ad3910d5d",
+        "references/bpy-patterns.md": "db076119575c59102a916e5cfa24e082fc271e043b6e45acbd505aaa311891ae",
+        "references/workflows.md": "47a94e3b46a2a8e2652b4da956807837ad075acfda3245ed9013cda85b0d7027",
+        "scripts/_bpyx.py": "625f34054e3888603230ee144815790190bd21153af5f38b5cd9f272c3c620a3",
+        "scripts/env_report.py": "56dd4bc57d19ccadebd08b78b441deb66c64347e6a2a8dce5d7c178b110175ea",
+        "scripts/run_in_blender.py": "e4100b1ea148bebaf0212b6cb23323cc6cca4e4c7b9bb743285929f7b2a25880",
+        "scripts/skill_aliases.txt": "8eb684272aed2a1a77dd64d4f1fb06bab6eea1707ee60b0376f47c3c4447c7aa",
+        "SKILL.md": "0114048df5f30a13ad445c08250dd1887b6e566aaaa3c1685b9b6a7c61b58e10"
+      }
+    },
+    {
+      "name": "blender-camera-framing",
+      "group": "blender",
+      "task": "Check framing across a shot",
+      "ua": "Перевірити композицію кадру в русі",
+      "prompt": "Find the first frame where the helmet leaves the 9:16 crop. Suggest a camera adjustment.",
+      "exampleUA": "Знайди перший кадр, де шолом виходить за межі 9:16. Запропонуй корекцію камери.",
+      "source": "blender",
+      "path": "skills/blender-camera-framing",
+      "requires": [
+        "blender-core"
+      ],
+      "files": {
+        "agents/openai.yaml": "6db1234a6e3aee8c29ff903e58c2e39b7a97e99cedc0d853a085fb4f3cad5652",
+        "LICENSE": "d81d0037e3a29a01ccfefaae420d5ba73e905cabf3995700e9075c7205c06cc5",
+        "scripts/_bpyx.py": "625f34054e3888603230ee144815790190bd21153af5f38b5cd9f272c3c620a3",
+        "scripts/camera_frame.py": "792bfdd22378f8d0d023ea896463c29ad43f6a2e5744217c30a6fca2bce88ea7",
+        "SKILL.md": "b877ebe463dc5a6297d52e284118aca61fad0990d91b360ef2380ed0da5b0bb8"
+      }
+    },
+    {
+      "name": "blender-asset-qa",
+      "group": "blender",
+      "task": "Check a mesh before export",
+      "ua": "Перевірити модель перед експортом",
+      "prompt": "Check this prop for flipped normals, missing textures and floating parts. Report the affected objects.",
+      "exampleUA": "Перевір модель на перевернуті нормалі, втрачені текстури й відірвані деталі. Назви проблемні об’єкти.",
+      "source": "blender",
+      "path": "skills/blender-asset-qa",
+      "requires": [
+        "blender-core"
+      ],
+      "files": {
+        "agents/openai.yaml": "837f2e55d91f10055cf7704fac247527306aaa55d071d7da97f77b172892923a",
+        "LICENSE": "d81d0037e3a29a01ccfefaae420d5ba73e905cabf3995700e9075c7205c06cc5",
+        "scripts/_bpyx.py": "625f34054e3888603230ee144815790190bd21153af5f38b5cd9f272c3c620a3",
+        "scripts/qa_check.py": "1556334125ee01630a0a50a262a5d1cf1ca61aa904fff647bd6037fd27c8973f",
+        "scripts/review_shots.py": "4abf32b5926fc78097d2a252afac55dcbfbe200eabd471b669dbfed957bde703",
+        "SKILL.md": "6e7e2389e947932787c9a42d953add004822e45ab408c976adc081ddd428b824"
+      }
+    },
+    {
+      "name": "blender-game-optimization",
+      "group": "blender",
+      "task": "Optimize a game asset",
+      "ua": "Полегшити модель для гри",
+      "prompt": "Measure triangles and texture memory for this prop. Propose a mobile LOD budget and flag silhouette risks.",
+      "exampleUA": "Порахуй трикутники й пам’ять текстур. Запропонуй бюджет LOD для мобільної гри й покажи ризики для силуету.",
+      "source": "blender",
+      "path": "skills/blender-game-optimization",
+      "requires": [
+        "blender-core",
+        "blender-asset-qa"
+      ],
+      "files": {
+        "agents/openai.yaml": "6b476f75e7ccdd3c54fc3fc03d48b0b7502000a5294fbf1d90edfb800928e45d",
+        "LICENSE": "d81d0037e3a29a01ccfefaae420d5ba73e905cabf3995700e9075c7205c06cc5",
+        "scripts/_bpyx.py": "625f34054e3888603230ee144815790190bd21153af5f38b5cd9f272c3c620a3",
+        "scripts/make_lods.py": "ef26a5bdf3d9db7d262be187e65988250b063763875b1ffc1edd736c50b16b6c",
+        "scripts/mesh_stats.py": "53b23e4d23e9fbfc11d1f274e224009e57601bd958df3e77c4b7439034d21ba7",
+        "SKILL.md": "c2c69a99de261b58ae37606d25724e58ccc6de8a4be1b41e6353f29c762895b5"
+      }
+    },
+    {
+      "name": "obsidian-markdown",
+      "group": "notes",
+      "task": "Link project notes",
+      "ua": "Зв’язати нотатки в Obsidian",
+      "prompt": "Turn this outline into an Obsidian project note with links to the source files and a callout for open questions.",
+      "exampleUA": "Зроби з цього плану нотатку Obsidian із посиланнями на вихідні файли та блоком відкритих питань.",
+      "source": "obsidian",
+      "path": "plugins/obsidian/skills/obsidian-markdown",
+      "requires": [],
+      "files": {
+        "LICENSE": "64c64d48361edfe8610016441bf593256ea9b67f133b00f47c55aa29ee878567",
+        "references/CALLOUTS.md": "9912ec2e3f8711f65b8ceb82cc19cbffc5e6f8ccf2ab627e18926c522c383d8b",
+        "references/EMBEDS.md": "63b6205507e28fb58cf200bc348a2b139e50ae739743e2e6316732148973cb7a",
+        "references/PROPERTIES.md": "f2d01b096a1c981a675e86b6a8c46bab271b278497646d465467b8120043b87c",
+        "SKILL.md": "e70f4cff55c6dacb83eeb81853abd3b4521c5414d3ff6696146573fefc553792"
+      }
+    },
+    {
+      "name": "obsidian-bases",
+      "group": "notes",
+      "task": "Track projects in Obsidian Bases",
+      "ua": "Звести проєкти в Obsidian Bases",
+      "prompt": "Build a .base view of active projects sorted by deadline. Keep notes with missing dates visible.",
+      "exampleUA": "Зроби подання .base для активних проєктів за дедлайном. Залиш видимими нотатки без дат.",
+      "source": "obsidian",
+      "path": "plugins/obsidian/skills/obsidian-bases",
+      "requires": [],
+      "files": {
+        "LICENSE": "64c64d48361edfe8610016441bf593256ea9b67f133b00f47c55aa29ee878567",
+        "references/FUNCTIONS_REFERENCE.md": "511f0fbf268ca44315659f64b313b3409bfe405f3cc9913d7d41e8f9262ee299",
+        "SKILL.md": "8146863c4b5cfee9174f6cb81f97347a356ab1a4c4c3f33475493c709457521c"
+      }
+    }
+  ],
+  "licenses": {
+    "agent-toolkit/LICENSE": "4b4447da5344f8b2d3a8a19ba8366d1ac7a24d9ab4690bd04576dc772ddf8321",
+    "awesome-copilot/LICENSE": "e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823",
+    "awesome-gamedev-agent-skills/LICENSE": "6f82dcfeb95a1c0a0452180a3b16f21bf82111780018fed59d95a052b5b75f6c",
+    "awesome-gamedev-agent-skills/NOTICE": "2dcb65b1c5be24e5ba11e937f3996100f4e980d8cf8ac5b30ba1d70dae6c40f8",
+    "blender-skills/LICENSE": "d81d0037e3a29a01ccfefaae420d5ba73e905cabf3995700e9075c7205c06cc5",
+    "obsidian-skills/LICENSE": "64c64d48361edfe8610016441bf593256ea9b67f133b00f47c55aa29ee878567",
+    "skills/LICENSE.txt": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
+    "skills/THIRD_PARTY_NOTICES.md": "a8ff7a84dee9dfb42ab448de281784387ceafdf63881b7c070ee2de7f6ed865c",
+    "ui-ux-pro-max-skill/LICENSE": "738f69dfa83db5c347c678fb9d90e560877059f0de93a327c39001bff92dc014"
+  }
+}
