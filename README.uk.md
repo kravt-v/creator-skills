@@ -1,6 +1,6 @@
 # Creator Skills
 
-[English](README.md) · [Завантажити ZIP](https://github.com/KraVa1499/creator-skills/archive/refs/heads/main.zip) · [Джерела й ліцензії](SOURCES.md)
+[English](README.md) · [Русский](README.ru.md) · [Завантажити ZIP](https://github.com/KraVa1499/creator-skills/archive/refs/heads/main.zip) · [Джерела й ліцензії](SOURCES.md)
 
 **20 скілів для Codex та Antigravity** із 7 відкритих репозиторіїв. Вибери задачу, відкрий скіл і спробуй запит у сусідній колонці.
 

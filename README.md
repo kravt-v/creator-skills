@@ -1,6 +1,6 @@
 # Creator Skills
 
-[Українською](README.uk.md) · [Download ZIP](https://github.com/KraVa1499/creator-skills/archive/refs/heads/main.zip) · [Sources & licenses](SOURCES.md)
+[Українською](README.uk.md) · [Русский](README.ru.md) · [Download ZIP](https://github.com/KraVa1499/creator-skills/archive/refs/heads/main.zip) · [Sources & licenses](SOURCES.md)
 
 **20 skills for Codex and Antigravity** from 7 public repositories. Pick a task, read the skill and try the example beside it.
 
