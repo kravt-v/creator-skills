@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Driver view · Sierra Pass</title><link rel="stylesheet" href="base.css">
+<style>
+body{height:100svh;min-height:290px;--unit:min(1vw,1.82vh);padding:max(4vh,env(safe-area-inset-top)) max(4vw,env(safe-area-inset-right)) max(4vh,env(safe-area-inset-bottom)) max(4vw,env(safe-area-inset-left));background:linear-gradient(180deg,#07151fc9,transparent 30%,transparent 65%,#04121fc4),url('chase.webp') center/cover no-repeat;display:flex;flex-direction:column;justify-content:space-between;font-size:max(15px,1.45em);color:white;text-shadow:0 2px 6px #000b}
+header,footer,.speedbox,.cue,.timing,.meta{display:flex;align-items:center;justify-content:space-between}
+header{align-items:flex-start}
+.meta{gap:1em;font-size:max(13px,1.38vw);font-weight:600;justify-content:flex-start}
+.meta svg{width:1em}
+.time{font-size:calc(4.55 * var(--unit));line-height:1.18}
+.time small{font-size:.64em}
+.speed{font-size:calc(8.9 * var(--unit));line-height:.95}
+.cue{background:#08191ce3;border-radius:.32em;gap:.45em;padding:.35em .55em;font:700 max(20px,2vw)/1 Stage;border-bottom:5px solid #aefd55}
+.cue svg{width:1.7em;height:1.7em}
+.position{display:flex;align-items:baseline;gap:.5em;justify-content:flex-end}
+.position em{font-size:calc(4.8 * var(--unit))}
+.position span{font:700 max(20px,2.35vw)/1 Stage}
+header>div:first-child,header>div:last-child{width:26%}
+header>div:last-child .meta{justify-content:flex-end}
+footer{align-items:flex-end}
+.map{width:calc(16 * var(--unit));filter:drop-shadow(0 1px 5px #0009)}
+.gauge{position:relative;width:calc(21 * var(--unit));aspect-ratio:1}
+.gauge>svg{width:100%;height:100%;filter:drop-shadow(0 2px 5px #0008)}
+.speedbox{position:absolute;inset:0;flex-direction:column;justify-content:center}
+.speedbox .meta{font-weight:700;font-size:max(12px,1.2vw);letter-spacing:.13em}
+.gear{position:absolute;bottom:0;left:40%;width:20%;height:22%;text-align:center;line-height:1;color:#102024;background:var(--paper);font:italic 900 calc(3.75 * var(--unit))/1.12 Stage;text-shadow:none;transform:skew(-6deg)}
+.progress{margin:0 1em .3em;flex:1;max-width:30%;height:5px;background:#fff7;display:flex;justify-content:space-between;position:relative}
+.progress:before{content:"";position:absolute;background:white;width:61%;height:100%}
+.progress:after{content:"";position:absolute;left:61%;width:13px;height:13px;background:#ff6043;border:2px solid white;transform:translate(-50%,-6px) rotate(45deg)}
+.progress i{background:white;width:3px;height:11px;transform:translateY(-3px)}
+a{display:inline-flex;align-items:center;min-height:44px}
+@media(max-aspect-ratio:5/4){body{--unit:min(1.35vw,1.8vh);padding-inline:4vw}.progress{max-width:18%}.map{width:23vw}.cue{font-size:17px}header>div:first-child{width:auto}header>div:last-child{width:auto}}
+@media(max-aspect-ratio:3/4){body{--unit:1.7vw;background-size:cover,auto 100%;background-position:center,48% center}.progress{display:none}.cue{position:absolute;top:20%;left:50%;transform:translateX(-50%)}.map{width:27vw}.gauge{width:34vw}.gear{font-size:6vw}.time{font-size:8vw}}
+</style></head>
+<body>
+<header>
+<div>
+ <a href="index.html" class="meta" aria-label="Back to the journal"><svg viewBox="0 0 18 18"><path d="M12 2L5 9L12 16" stroke="white" fill="none" stroke-width="2"/></svg>Stage 03</a>
+ <div class="time display">04:16<small>.82</small></div>
+</div>
+<div class="cue" aria-label="Turn right in 80 metres"><svg viewBox="0 0 50 50"><path d="M10 44V29Q10 15 24 15H39M27 3L40 15L27 27" fill="none" stroke="#aefd55" stroke-width="7"/></svg>80 m</div>
+<div><div class="meta" style="min-height:44px">Position</div><div class="position"><em class="display">02</em><span>/ 12</span></div></div>
+</header>
+<footer>
+<svg class="map" viewBox="0 0 230 220" fill="none" aria-label="Route ahead">
+<path d="M14 210L50 185Q74 166 62 148L41 124Q24 103 58 99L122 96Q156 95 158 76L161 36Q162 14 188 14L221 16" stroke="#182628bb" stroke-width="15" stroke-linecap="round"/>
+<path d="M14 210L50 185Q74 166 62 148L41 124Q24 103 58 99L122 96Q156 95 158 76L161 36Q162 14 188 14L221 16" stroke="white" stroke-width="7" stroke-linecap="round"/>
+<path d="M14 210L50 185Q74 166 62 148L41 124Q24 103 58 99L95 98" stroke="#ff5834" stroke-width="7" stroke-linecap="round"/>
+<path d="M80 82L117 97L81 113L87 97Z" fill="#ff492b" stroke="white" stroke-width="4" stroke-linejoin="round"/>
+</svg>
+<div class="progress" aria-label="61 percent of stage completed"><i></i><i></i><i></i><i></i><i></i></div>
+<div class="gauge">
+<svg viewBox="0 0 270 270" aria-hidden="true">
+ <circle cx="135" cy="135" r="115" fill="#04152033" stroke="#ffffff55" stroke-width="10" stroke-dasharray="542 999" transform="rotate(135 135 135)"/>
+ <circle cx="135" cy="135" r="115" fill="none" stroke="#fff" stroke-width="10" stroke-dasharray="424 999" transform="rotate(135 135 135)"/>
+ <circle cx="135" cy="135" r="115" fill="none" stroke="#ff5638" stroke-width="10" stroke-dasharray="92 999" transform="rotate(359 135 135)"/>
+ <path d="M135 6V36 M44 44L57 57 M6 135H24 M226 44L213 57 M246 135H264" stroke="white" stroke-width="3"/>
+</svg>
+<div class="speedbox"><div class="speed">118</div><span class="meta">KM/H</span></div>
+<div class="gear" aria-label="Gear 4">4</div>
+</div>
+</footer></body></html>

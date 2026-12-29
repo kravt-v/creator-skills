@@ -1,0 +1,16 @@
+@font-face{font-family:Barlow;src:url(fonts/Barlow-Regular.ttf)}
+@font-face{font-family:Barlow;src:url(fonts/Barlow-SemiBold.ttf);font-weight:600}
+@font-face{font-family:Barlow;src:url(fonts/Barlow-Bold.ttf);font-weight:700}
+@font-face{font-family:Stage;src:url(fonts/BarlowCondensed-BlackItalic.ttf);font-style:italic;font-weight:900}
+@font-face{font-family:Stage;src:url(fonts/BarlowCondensed-Bold.ttf);font-weight:700}
+*{box-sizing:border-box}
+:root{--ink:#0c2430;--paper:#fff6e5;--red:#fa492b;--ice:#a9dce1;--sky:#285465;--pad:5.2vw}
+body,h1,h2,p{margin:0}
+body{background:var(--ink);color:var(--paper);font:400 18px/1.35 Barlow,Arial,sans-serif}
+h1,.speed,.display{font:italic 900 1em/.78 Stage,Impact,sans-serif;letter-spacing:0}
+a{color:inherit;text-decoration:none}
+button{color:inherit;background:none;border:none;padding:0;cursor:pointer;font:inherit}
+:focus-visible{outline:3px solid #ffc356;outline-offset:6px}
+[hidden]{display:none!important}
+svg{display:block}
+.stripe{height:.68em;width:.22em;background:var(--red);display:inline-block;transform:skewX(-19deg);margin:0 .06em 0 .11em;box-shadow:.28em 0 0 var(--red),.56em 0 0 var(--red)}

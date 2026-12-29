@@ -6,6 +6,23 @@
 
 [Ігри · 6](#games)　/　[Діаграми · 4](#diagrams)　/　[Дизайн · 4](#design)　/　[Blender · 4](#blender)　/　[Obsidian · 2](#notes)
 
+## Вибери скіл для дизайну за прикладом
+
+Один етап ралі й чотири різні задачі. Натисни на зображення, щоб побачити запит, код і команду встановлення.
+
+| **11 · Лендинг** · [frontend-design](examples/sierra-pass/README.uk.md#frontend-design) | **12 · Шрифти й палітра** · [ui-ux-pro-max](examples/sierra-pass/README.uk.md#ui-ux-pro-max) |
+|:---|:---|
+| [![Лендинг](examples/sierra-pass/shots/11-landing.jpg)](examples/sierra-pass/README.uk.md#frontend-design) | [![Шрифти й палітра](examples/sierra-pass/shots/12-style.jpg)](examples/sierra-pass/README.uk.md#ui-ux-pro-max) |
+| **13 · Інтерфейс гонки** · [game-ui-ux](examples/sierra-pass/README.uk.md#game-ui-ux) | **14 · Тест мобільного меню** · [webapp-testing](examples/sierra-pass/README.uk.md#webapp-testing) |
+| [![Інтерфейс гонки](examples/sierra-pass/shots/13-hud.jpg)](examples/sierra-pass/README.uk.md#game-ui-ux) | [![Тест мобільного меню](examples/sierra-pass/shots/14-test.jpg)](examples/sierra-pass/README.uk.md#webapp-testing) |
+
+<details>
+<summary>Попроси агента вибрати один скіл</summary>
+
+> Мені потрібен лендинг для автоперегонів. Переглянь розділ design у https://github.com/KraVa1499/creator-skills і вибери найдоречніший скіл. Перевір, що вже встановлено. Якщо його бракує, встанови лише цей скіл у поточний проєкт. Збережи наявні файли. Назви скіл і перевір встановлення.
+
+</details>
+
 ## Встановлення
 
 Потрібен [Node.js 22+](https://nodejs.org/). Завантаж і розпакуй ZIP. У Windows двічі клацни **Install-All.cmd**, щоб додати всю збірку.
@@ -62,6 +79,8 @@
 ### Дизайн
 
 `node install.mjs design`
+
+[Відкрити чотири приклади із запитами](examples/sierra-pass/README.uk.md)
 
 | # | Задача | Скіл | Приклад запиту |
 |---|---|---|---|

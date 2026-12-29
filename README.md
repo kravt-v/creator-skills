@@ -6,6 +6,23 @@
 
 [Games · 6](#games)　/　[Diagrams · 4](#diagrams)　/　[Design · 4](#design)　/　[Blender · 4](#blender)　/　[Obsidian · 2](#notes)
 
+## Choose a design skill by example
+
+One rally stage, four different tasks. Pick a preview for its prompt, source and install command.
+
+| **11 · Landing page** · [frontend-design](examples/sierra-pass/README.md#frontend-design) | **12 · Type and palette** · [ui-ux-pro-max](examples/sierra-pass/README.md#ui-ux-pro-max) |
+|:---|:---|
+| [![Landing page](examples/sierra-pass/shots/11-landing.jpg)](examples/sierra-pass/README.md#frontend-design) | [![Type and palette](examples/sierra-pass/shots/12-style.jpg)](examples/sierra-pass/README.md#ui-ux-pro-max) |
+| **13 · Racing HUD** · [game-ui-ux](examples/sierra-pass/README.md#game-ui-ux) | **14 · Mobile menu test** · [webapp-testing](examples/sierra-pass/README.md#webapp-testing) |
+| [![Racing HUD](examples/sierra-pass/shots/13-hud.jpg)](examples/sierra-pass/README.md#game-ui-ux) | [![Mobile menu test](examples/sierra-pass/shots/14-test.jpg)](examples/sierra-pass/README.md#webapp-testing) |
+
+<details>
+<summary>Ask your agent to pick one</summary>
+
+> I need a landing page for a racing event. Review the design skills at https://github.com/KraVa1499/creator-skills and choose the best fit. Check what is installed, then install only the chosen skill in this project if missing. Keep existing files. Tell me the skill name and verify the installation.
+
+</details>
+
 ## Install
 
 With [Node.js 22+](https://nodejs.org/) installed, download and extract the ZIP. On Windows, double-click **Install-All.cmd** to add the full set.
@@ -62,6 +79,8 @@ A skill is a folder of instructions, sometimes with scripts and examples. Click 
 ### Design
 
 `node install.mjs design`
+
+[See the four design examples and prompts](examples/sierra-pass/README.md)
 
 | # | Task | Skill | Example prompt |
 |---|---|---|---|

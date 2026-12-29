@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sierra Pass · Gravel Journal</title>
+<link rel="stylesheet" href="base.css">
+<style>
+header,nav,footer,.index,.tag,.number{display:flex;align-items:center}
+header,footer{justify-content:space-between;padding-inline:var(--pad)}
+header{height:clamp(72px,10.6vh,98px);background:var(--paper);color:var(--ink);position:relative;z-index:2}
+.mast{font:italic 900 clamp(29px,2.4vw,47px)/1 Stage;letter-spacing:-.025em;text-transform:uppercase;white-space:nowrap}
+.mast b{color:#d82e19}
+nav{gap:3.3vw;font-weight:600;font-size:clamp(16px,1.27vw,24px)}
+nav a:hover,nav a[aria-current]{text-decoration:underline;text-decoration-color:var(--red);text-decoration-thickness:3px;text-underline-offset:7px}
+.number{font-size:clamp(15px,1.24vw,22px);font-weight:600;gap:.8em}
+.number i{height:1em;width:2em;transform:skew(-16deg);background:repeating-conic-gradient(var(--ink) 0% 25%,transparent 25% 50%) 0 0/.5em .5em}
+#menu{display:none}
+main{min-height:calc(100svh - clamp(72px,10.6vh,98px) - clamp(88px,13.2vh,132px));background:linear-gradient(90deg,rgba(6,25,32,.72),rgba(6,25,32,.23) 32%,transparent 59%),url(pass.webp) center 58%/cover;display:flex;align-items:center;padding:3.6vw var(--pad)}
+.tag{font-weight:600;font-size:clamp(16px,1.4vw,24px);gap:.9em}
+.tag:before{content:"";width:2.4em;height:3px;background:var(--red)}
+h1{font-size:clamp(86px,min(13.45vw,22.7vh),265px);margin:.10em 0 .15em -.028em;line-height:.81}
+h1 .stripe{font-size:.77em;margin-bottom:.02em}
+.deck{font-size:clamp(17px,1.45vw,27px);line-height:1.32;max-width:18em;font-weight:600}
+footer{height:clamp(88px,13.2vh,132px);background:var(--ink);gap:3vw}
+.index{gap:1em;flex-shrink:0}
+.index span{display:block;line-height:1.22;color:var(--ice);font-weight:600;font-size:clamp(15px,1.07vw,22px)}
+.index strong{font:700 clamp(23px,2.2vw,40px)/1.1 Stage}
+.index svg{width:clamp(33px,3vw,60px);color:var(--ice)}
+.route{width:29%;height:68%}
+@media(min-aspect-ratio:21/10){main{background-size:cover,auto 100%;background-position:center,right center;background-repeat:no-repeat}}
+@media(max-aspect-ratio:5/4){main{background-position:center,65% center}h1{font-size:15vw}.route{width:20%}.deck{max-width:14em}}
+@media(max-width:760px),(max-aspect-ratio:4/5){
+ :root{--pad:6vw}
+ header{height:70px}header .number{display:none}
+ #menu{display:flex;gap:12px;align-items:center;min-height:48px;font-weight:600;font-size:17px}
+ #menu svg{width:24px}
+ nav{display:none;position:absolute;inset:100% 0 auto;background:var(--paper);color:var(--ink);padding:0 var(--pad) 1.6em;gap:0;box-shadow:0 12px 30px #00131d45}
+ #menu[aria-expanded=true]+nav{display:grid}
+ nav a{padding:.44em 0 .53em;font:700 33px/1.15 Stage;border-top:1px solid #1129354d}
+ nav a[aria-current]{color:#b42711;text-decoration:none}
+ main{min-height:max(510px,calc(100svh - 160px));align-items:flex-start;padding:clamp(32px,5vh,80px) var(--pad) 260px;
+ background:linear-gradient(180deg,var(--ink) 0% 25%,transparent 63%),url(pass.webp) 91% bottom/auto 74% no-repeat;background-color:var(--ink)}
+ h1{font-size:clamp(85px,24vw,152px)}.tag{font-size:16px}.deck{font-size:17px;max-width:17em;text-shadow:0 1px 5px #071b28}
+ footer{height:90px;gap:12px}.route,.index svg{display:none}.index strong{font-size:22px}.index span{font-size:14px}
+}
+@media(max-width:760px),(max-aspect-ratio:4/5){
+ main{--pic:min(69%,94vw);background-image:linear-gradient(var(--ink) 0%,transparent 34%),url(pass.webp);background-repeat:no-repeat;background-size:100% var(--pic),auto var(--pic);background-position:center bottom,87% bottom}
+}
+h1{letter-spacing:-.009em}
+</style></head>
+<body>
+<header>
+ <a class="mast" href="index.html">Gravel<b>.</b> Journal</a>
+ <button id="menu" aria-expanded="false" aria-controls="sections"><span>Menu</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M1 7H23M1 16H23"/></svg></button>
+ <nav id="sections" aria-label="Journal"><a href="index.html" aria-current="page">The stage</a><a href="style.html">Design notes</a><a href="hud.html">Driver view</a></nav>
+ <div class="number"><i></i> Issue 17</div>
+</header>
+<main><article>
+ <div class="tag">Gravel rally / Stage 03</div>
+ <h1>SIERRA<br>PASS<i class="stripe"></i></h1>
+ <p class="deck">Six hairpins, a loose gravel ridge and one last run before sunset.</p>
+</article></main>
+<footer>
+ <div class="index"><svg viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M4 38L14 6H30L40 38M22 6V13M22 18V25M22 30V38"/></svg><div><span>Distance</span><strong>12.8 km</strong></div></div>
+ <div class="index"><svg viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M2 36L19 6L36 36ZM26 18L31 12L43 36H36M11 21L17 19L21 23L26 19"/></svg><div><span>Ascent</span><strong>840 m</strong></div></div>
+ <div class="index"><svg viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="22" cy="24" r="15"/><path d="M22 24L29 16M22 9V3M16 3H28M34 12L38 8"/></svg><div><span>Stage record</span><strong>06:24.83</strong></div></div>
+ <svg class="route" viewBox="0 0 370 71" fill="none"><path d="M5 57L37 53L64 36L93 36L116 52L134 51L169 18L202 17L217 31L236 32L250 25L266 31L291 31L311 12L364 8" stroke="#a9dce1" stroke-width="3" stroke-linejoin="round"/><circle cx="6" cy="57" r="6" fill="#fa492b"/><circle cx="364" cy="8" r="6" fill="#fff6e5"/></svg>
+</footer>
+<script>
+const menu=document.querySelector('#menu');
+function toggle(open){
+ menu.setAttribute('aria-expanded',String(open));
+ menu.querySelector('span').textContent=open?'Close':'Menu';
+ menu.querySelector('path').setAttribute('d',open?'M3 3L21 21M3 21L21 3':'M1 7H23M1 16H23');
+}
+menu.addEventListener('click',()=>toggle(menu.getAttribute('aria-expanded')!=='true'));
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&menu.getAttribute('aria-expanded')==='true'){toggle(false);menu.focus()}});
+document.addEventListener('click',e=>{if(!e.target.closest('header'))toggle(false)});
+window.addEventListener('resize',()=>toggle(false));
+</script>
+</body></html>

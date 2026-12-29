@@ -6,6 +6,23 @@
 
 [Игры · 6](#games)　/　[Диаграммы · 4](#diagrams)　/　[Дизайн · 4](#design)　/　[Blender · 4](#blender)　/　[Obsidian · 2](#notes)
 
+## Выбери скилл для дизайна по примеру
+
+Один этап ралли и четыре разные задачи. Нажми на изображение, чтобы увидеть запрос, код и команду установки.
+
+| **11 · Лендинг** · [frontend-design](examples/sierra-pass/README.ru.md#frontend-design) | **12 · Шрифты и палитра** · [ui-ux-pro-max](examples/sierra-pass/README.ru.md#ui-ux-pro-max) |
+|:---|:---|
+| [![Лендинг](examples/sierra-pass/shots/11-landing.jpg)](examples/sierra-pass/README.ru.md#frontend-design) | [![Шрифты и палитра](examples/sierra-pass/shots/12-style.jpg)](examples/sierra-pass/README.ru.md#ui-ux-pro-max) |
+| **13 · Интерфейс гонки** · [game-ui-ux](examples/sierra-pass/README.ru.md#game-ui-ux) | **14 · Тест мобильного меню** · [webapp-testing](examples/sierra-pass/README.ru.md#webapp-testing) |
+| [![Интерфейс гонки](examples/sierra-pass/shots/13-hud.jpg)](examples/sierra-pass/README.ru.md#game-ui-ux) | [![Тест мобильного меню](examples/sierra-pass/shots/14-test.jpg)](examples/sierra-pass/README.ru.md#webapp-testing) |
+
+<details>
+<summary>Попроси агента выбрать один скилл</summary>
+
+> Мне нужен лендинг для автогонок. Изучи раздел design в https://github.com/KraVa1499/creator-skills и выбери подходящий скилл. Проверь, что уже установлено. Если его нет, установи только выбранный скилл в текущий проект. Сохрани существующие файлы. Назови скилл и проверь установку.
+
+</details>
+
 ## Установка
 
 Понадобится [Node.js 22 или новее](https://nodejs.org/). Скачай и распакуй ZIP. В Windows дважды щёлкни по **Install-All.cmd**, чтобы установить весь набор.
@@ -62,6 +79,8 @@
 ### Дизайн
 
 `node install.mjs design`
+
+[Открыть четыре примера с запросами](examples/sierra-pass/README.ru.md)
 
 | # | Задача | Скилл | Пример запроса |
 |---|---|---|---|

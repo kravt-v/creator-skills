@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Design notes · Sierra Pass</title><link rel="stylesheet" href="base.css">
+<style>
+body{background:var(--paper);color:var(--ink);font-weight:600;display:flex;flex-direction:column;min-height:100svh}
+header,footer,.colors,section{display:flex}
+header,footer{margin:0 var(--pad);align-items:center;justify-content:space-between;font-size:clamp(17px,1.52vw,28px)}
+header{height:13vh;min-height:76px;border-bottom:2px solid var(--ink)}
+a:hover{text-decoration:underline}
+section{margin:auto var(--pad);align-items:center;padding:3vw 0}
+.words{width:53%}
+h1{font-size:clamp(80px,11.3vw,212px);margin:0 0 .19em -.03em}
+p{font-size:clamp(18px,1.65vw,32px)}
+.specimen{width:47%;background:var(--ink);color:var(--paper);padding:2.5vw 3vw;box-shadow:.8vw .8vw 0 var(--red)}
+.specimen>div{display:flex;align-items:center;justify-content:space-between}
+.specimen span{font-size:clamp(17px,1.41vw,26px)}
+.specimen .display{font-size:8vw;letter-spacing:0}
+hr{border:0;border-top:1px solid #fff4;margin:1.55vw 0}
+.pair{font-size:6.7vw;font-weight:600;letter-spacing:-.05em;line-height:1}
+.colors{margin:0 var(--pad) 3.8vw;min-height:21vh}
+.colors div{flex:1;background:var(--c);color:var(--v,var(--paper));display:flex;flex-direction:column;justify-content:space-between;padding:1.7vw;font-size:clamp(15px,1.33vw,22px)}
+.colors div:last-child{box-shadow:inset 0 0 0 2px var(--ink)}
+strong{font:700 clamp(24px,2.4vw,47px)/1 Stage}
+@media(max-width:720px){header{font-size:16px;min-height:68px;height:9vh}section{display:block;padding:7vw 0}.words,.specimen{width:100%}h1{font-size:21vw}.specimen{margin-top:7vw;padding:5vw}.specimen .display,.pair{font-size:13vw}hr{margin:3vw 0}.colors{display:grid;grid-template-columns:1fr 1fr}.colors div{padding:4vw;gap:6vw}.colors div:first-child{grid-column:span 2}}
+</style></head>
+<body>
+<header><a href="index.html">← &nbsp; Gravel Journal</a><span>Design notes &nbsp; / &nbsp; 17</span></header>
+<section>
+ <div class="words"><h1>SIERRA<br>PASS<i class="stripe"></i></h1><p>Barlow Condensed &amp; Barlow</p></div>
+ <div class="specimen"><div><b class="display">Aa</b><span>Black Italic &nbsp; / &nbsp; 900</span></div><hr><div><b class="pair">Aa</b><span>Semibold &nbsp; / &nbsp; 600</span></div></div>
+</section>
+<div class="colors">
+<div style="--c:var(--ink)"><strong>Night</strong>#0C2430</div>
+<div style="--c:var(--sky)"><strong>Ridge</strong>#285465</div>
+<div style="--c:var(--ice);--v:var(--ink)"><strong>Mist</strong>#A9DCE1</div>
+<div style="--c:var(--red);--v:#101010"><strong>Flare</strong>#FA492B</div>
+<div style="--c:var(--paper);--v:var(--ink)"><strong>Paper</strong>#FFF6E5</div>
+</div></body></html>
