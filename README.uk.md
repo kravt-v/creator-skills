@@ -1,6 +1,6 @@
 # Creator Skills
 
-[English](README.md) · [Русский](README.ru.md) · [Завантажити ZIP](https://github.com/KraVa1499/creator-skills/archive/refs/heads/main.zip) · [Джерела й ліцензії](SOURCES.md)
+[English](README.md) · [Русский](README.ru.md) · [Завантажити ZIP](https://github.com/kravt-v/creator-skills/archive/refs/heads/main.zip) · [Джерела й ліцензії](SOURCES.md)
 
 **20 скілів для Codex та Antigravity** із 7 відкритих репозиторіїв. Вибери задачу, відкрий скіл і спробуй запит у сусідній колонці.
 
@@ -19,7 +19,7 @@
 <details>
 <summary>Попроси агента вибрати один скіл</summary>
 
-> Мені потрібен лендинг для автоперегонів. Переглянь розділ design у https://github.com/KraVa1499/creator-skills і вибери найдоречніший скіл. Перевір, що вже встановлено. Якщо його бракує, встанови лише цей скіл у поточний проєкт. Збережи наявні файли. Назви скіл і перевір встановлення.
+> Мені потрібен лендинг для автоперегонів. Переглянь розділ design у https://github.com/kravt-v/creator-skills і вибери найдоречніший скіл. Перевір, що вже встановлено. Якщо його бракує, встанови лише цей скіл у поточний проєкт. Збережи наявні файли. Назви скіл і перевір встановлення.
 
 </details>
 
@@ -129,4 +129,4 @@
 - [Remotion](https://github.com/remotion-dev/skills) · Робота з відео в React.
 - [Impeccable](https://github.com/pbakaus/impeccable) · Аналіз і доопрацювання інтерфейсів.
 
-Добірку зібрав [KraVa1499](https://github.com/KraVa1499). Авторство скілів належить їхнім розробникам. [Джерела й ліцензії](SOURCES.md).
+Добірку зібрав [kravt-v](https://github.com/kravt-v). Авторство скілів належить їхнім розробникам. [Джерела й ліцензії](SOURCES.md).

@@ -1,6 +1,6 @@
 # Creator Skills
 
-[Українською](README.uk.md) · [Русский](README.ru.md) · [Download ZIP](https://github.com/KraVa1499/creator-skills/archive/refs/heads/main.zip) · [Sources & licenses](SOURCES.md)
+[Українською](README.uk.md) · [Русский](README.ru.md) · [Download ZIP](https://github.com/kravt-v/creator-skills/archive/refs/heads/main.zip) · [Sources & licenses](SOURCES.md)
 
 **20 skills for Codex and Antigravity** from 7 public repositories. Pick a task, read the skill and try the example beside it.
 
@@ -19,7 +19,7 @@ One rally stage, four different tasks. Pick a preview for its prompt, source and
 <details>
 <summary>Ask your agent to pick one</summary>
 
-> I need a landing page for a racing event. Review the design skills at https://github.com/KraVa1499/creator-skills and choose the best fit. Check what is installed, then install only the chosen skill in this project if missing. Keep existing files. Tell me the skill name and verify the installation.
+> I need a landing page for a racing event. Review the design skills at https://github.com/kravt-v/creator-skills and choose the best fit. Check what is installed, then install only the chosen skill in this project if missing. Keep existing files. Tell me the skill name and verify the installation.
 
 </details>
 
@@ -129,4 +129,4 @@ These projects are separate from the installer.
 - [Remotion](https://github.com/remotion-dev/skills) · Video in React.
 - [Impeccable](https://github.com/pbakaus/impeccable) · Interface critique and polish.
 
-Curated by [KraVa1499](https://github.com/KraVa1499). Each skill belongs to its original authors. See [credits and licenses](SOURCES.md).
+Curated by [kravt-v](https://github.com/kravt-v). Each skill belongs to its original authors. See [credits and licenses](SOURCES.md).

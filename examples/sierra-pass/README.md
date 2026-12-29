@@ -4,7 +4,7 @@
 
 A fictional rally stage seen through four different tasks. The images below are Chromium screenshots of the included HTML and CSS. The two backgrounds were generated with ImageGen. The racing overlay uses sample values. There is no playable game or live telemetry.
 
-Download and extract the [repository ZIP](https://github.com/KraVa1499/creator-skills/archive/refs/heads/main.zip). Open [index.html](index.html) locally to explore the layout, type study and driver view. Run the install commands from the **repository root** with Node.js 22+. Each command installs one skill.
+Download and extract the [repository ZIP](https://github.com/kravt-v/creator-skills/archive/refs/heads/main.zip). Open [index.html](index.html) locally to explore the layout, type study and driver view. Run the install commands from the **repository root** with Node.js 22+. Each command installs one skill.
 
 [Landing page](#frontend-design) · [Type and palette](#ui-ux-pro-max) · [Racing HUD](#game-ui-ux) · [Mobile menu test](#webapp-testing)
 

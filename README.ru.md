@@ -1,6 +1,6 @@
 # Creator Skills
 
-[English](README.md) · [Українською](README.uk.md) · [Скачать ZIP](https://github.com/KraVa1499/creator-skills/archive/refs/heads/main.zip) · [Источники и лицензии](SOURCES.md)
+[English](README.md) · [Українською](README.uk.md) · [Скачать ZIP](https://github.com/kravt-v/creator-skills/archive/refs/heads/main.zip) · [Источники и лицензии](SOURCES.md)
 
 **20 скиллов для Codex и Antigravity** из 7 открытых репозиториев. Выбери задачу, открой инструкцию и попробуй запрос из соседней колонки.
 
@@ -19,7 +19,7 @@
 <details>
 <summary>Попроси агента выбрать один скилл</summary>
 
-> Мне нужен лендинг для автогонок. Изучи раздел design в https://github.com/KraVa1499/creator-skills и выбери подходящий скилл. Проверь, что уже установлено. Если его нет, установи только выбранный скилл в текущий проект. Сохрани существующие файлы. Назови скилл и проверь установку.
+> Мне нужен лендинг для автогонок. Изучи раздел design в https://github.com/kravt-v/creator-skills и выбери подходящий скилл. Проверь, что уже установлено. Если его нет, установи только выбранный скилл в текущий проект. Сохрани существующие файлы. Назови скилл и проверь установку.
 
 </details>
 
@@ -129,4 +129,4 @@
 - [Remotion](https://github.com/remotion-dev/skills) · Работа с видео в React.
 - [Impeccable](https://github.com/pbakaus/impeccable) · Анализ и доработка интерфейсов.
 
-Подборку собрал [KraVa1499](https://github.com/KraVa1499). Авторы скиллов указаны в [списке источников и лицензий](SOURCES.md).
+Подборку собрал [kravt-v](https://github.com/kravt-v). Авторы скиллов указаны в [списке источников и лицензий](SOURCES.md).
